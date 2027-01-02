@@ -6,8 +6,8 @@
     "jcharette"
   ],
   "repo": "https://github.com/jcharette/holyarrs-plugin-channels-dvr",
-  "tag": "1.0.6",
-  "commit": "ec052ee5189f7cd0e5e7a17d4944a0446928149e",
-  "icon_url": "https://raw.githubusercontent.com/jcharette/holyarrs-plugin-channels-dvr/ec052ee5189f7cd0e5e7a17d4944a0446928149e/icon.svg",
+  "tag": "1.0.7",
+  "commit": "7d82eaba3d193c81932660a9ec9916e247207108",
+  "icon_url": "https://raw.githubusercontent.com/jcharette/holyarrs-plugin-channels-dvr/7d82eaba3d193c81932660a9ec9916e247207108/icon.svg",
   "min_app_version": "1.4.26"
 }
