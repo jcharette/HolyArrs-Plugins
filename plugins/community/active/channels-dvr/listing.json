@@ -2,10 +2,12 @@
   "id": "channels-dvr",
   "name": "Channels DVR",
   "description": "Connect Channels DVR to HolyArrs for Airing Soon badges, guide search, post-Comskip auto-import, request fulfillment, and Quality Rules.",
-  "authors": ["jcharette"],
+  "authors": [
+    "jcharette"
+  ],
   "repo": "https://github.com/jcharette/holyarrs-plugin-channels-dvr",
-  "tag": "1.0.3",
-  "commit": "72ffa8b11f8f27c2fce0a5274aaab54cc4e8ed40",
-  "icon_url": "https://raw.githubusercontent.com/jcharette/holyarrs-plugin-channels-dvr/72ffa8b11f8f27c2fce0a5274aaab54cc4e8ed40/icon.svg",
+  "tag": "1.0.5",
+  "commit": "41abf3abafd678fb0ebf2dbc5c75e75e6eee9434",
+  "icon_url": "https://raw.githubusercontent.com/jcharette/holyarrs-plugin-channels-dvr/41abf3abafd678fb0ebf2dbc5c75e75e6eee9434/icon.svg",
   "min_app_version": "1.4.26"
 }
